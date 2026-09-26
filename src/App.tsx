@@ -1,3 +1,4 @@
+import { useHead } from "@unhead/react"
 import { useEffect, useState } from "react";
 import type { ReactNode } from "react";
 import { ArrowUpRight, Mail } from "lucide-react";
@@ -212,6 +213,78 @@ function MangaDivider({
 }
 
 function App() {
+   useHead({
+    title: "Jhon Doe — AI Engineer & Game Developer",
+
+    meta: [
+      {
+        name: "description",
+        content:
+          "Jhon Doe — AI Engineer and Game Developer building AI-powered systems, intelligent NPCs, gameplay systems, and interactive experiences.",
+      },
+      {
+        name: "author",
+        content: "Jhon Doe",
+      },
+      {
+        name: "robots",
+        content: "index, follow",
+      },
+
+      // Open Graph
+      {
+        property: "og:type",
+        content: "website",
+      },
+      {
+        property: "og:title",
+        content: "Jhon Doe — AI Engineer & Game Developer",
+      },
+      {
+        property: "og:description",
+        content:
+          "Portfolio of Jhon Doe, an AI Engineer and Game Developer focused on AI systems, gameplay programming, intelligent NPCs, and interactive experiences.",
+      },
+      {
+        property: "og:url",
+        content: "https://www.jhondoe.my.id/",
+      },
+      {
+        property: "og:site_name",
+        content: "Jhon Doe Portfolio",
+      },
+      {
+        property: "og:image",
+        content: "https://www.jhondoe.my.id/og-image.png",
+      },
+
+      // Twitter / X
+      {
+        name: "twitter:card",
+        content: "summary_large_image",
+      },
+      {
+        name: "twitter:title",
+        content: "Jhon Doe — AI Engineer & Game Developer",
+      },
+      {
+        name: "twitter:description",
+        content:
+          "AI Engineer and Game Developer building intelligent systems, AI-driven gameplay, and interactive experiences.",
+      },
+      {
+        name: "twitter:image",
+        content: "https://www.jhondoe.my.id/og-image.png",
+      },
+    ],
+
+    link: [
+      {
+        rel: "canonical",
+        href: "https://www.jhondoe.my.id/",
+      },
+    ],
+  })
   const [introDone, setIntroDone] = useState(false);
   const [assetsReady, setAssetsReady] = useState(false);
 

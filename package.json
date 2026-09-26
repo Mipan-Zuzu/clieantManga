@@ -10,17 +10,18 @@
   },
   "dependencies": {
     "@tailwindcss/vite": "^4.3.3",
+    "@unhead/react": "^3.4.1",
     "@vitejs/plugin-react": "latest",
     "framer-motion": "latest",
     "gsap": "latest",
+    "ky": "latest",
     "lenis": "latest",
     "lucide-react": "latest",
+    "marked": "^18.0.14",
     "react": "latest",
     "react-dom": "latest",
     "tailwindcss": "^4.3.3",
-    "vite": "latest",
-    "ky": "latest",
-    "marked": "^18.0.14"
+    "vite": "latest"
   },
   "devDependencies": {
     "@types/react": "latest",
