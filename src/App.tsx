@@ -1,7 +1,7 @@
 import { useHead } from "@unhead/react"
 import { useEffect, useState } from "react";
 import type { ReactNode } from "react";
-import { ArrowUpRight, Mail } from "lucide-react";
+import { ArrowUpRight, Mail , FileText} from "lucide-react";
 
 import { MangaBackground } from "./components/MangaBackground";
 import { ChapterIndicator } from "./components/ChapterIndicator";
@@ -463,7 +463,8 @@ function App() {
                 GAME WORLDS THAT FEEL ALIVE.
               </SpeechBubble>
 
-              <a
+              <div className="flex flex-col gap-5 md:flex-row">
+                <a
                 className="comic-cta"
                 href="#work"
                 data-cursor
@@ -471,6 +472,15 @@ function App() {
                 VIEW PROJECTS
                 <ArrowUpRight size={17} />
               </a>
+              <a
+                className="comic-cta"
+                href="/file/jhondoe.pdf"
+                download
+              >
+                ViEW RESUME
+                <FileText size={17} />
+              </a>
+              </div>
             </div>
 
             <div
