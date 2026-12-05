@@ -6,7 +6,6 @@ import { ArrowUpRight, Mail , FileText} from "lucide-react";
 import { MangaBackground } from "./components/MangaBackground";
 import { ChapterIndicator } from "./components/ChapterIndicator";
 import { MangaCursor } from "./components/MangaCursor";
-import AIChatbot from "./components/AIChatbot";
 import { Intro } from "./components/Intro";
 
 import {
@@ -1095,7 +1094,7 @@ function App() {
                         {
                           project.number
                         }{" "}
-                        / 03
+                        / {String(projects.length).padStart(2, '0')}
                       </span>
 
                       <h3>
@@ -1129,9 +1128,11 @@ function App() {
                       </div>
 
                       <a
-                        href="#contact"
+                        href={project.link ?? '#work'}
                         className="project-link"
                         data-cursor
+                        target={project.link ? '_blank' : undefined}
+                        rel={project.link ? 'noopener noreferrer' : undefined}
                       >
                         VIEW PROJECT
 
@@ -1243,8 +1244,6 @@ function App() {
         </section>
       </main>
 
-
-      <AIChatbot />
     </div>
   );
 }

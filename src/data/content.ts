@@ -27,6 +27,7 @@ export type ProjectItem = {
   stack: string[]
   image: string
   scene: string
+  link? : string
 }
 
 export const journey: JourneyItem[] = [
@@ -150,56 +151,57 @@ export const experience: ExperienceItem[] = [
 export const projects: ProjectItem[] = [
   {
     number: '01',
-    title: 'NEURAL NPC',
-    subtitle: 'Simple AI NPC Behavior',
+    title: 'PHISHING WEBSITE DETECTOR',
+    subtitle: 'TF-IDF + BERT Representation',
     description:
-      'A simple game AI prototype where NPCs detect the player and react with different behaviors such as idle, patrol, chase, and attack.',
-    stack: ['Unity', 'C#', 'AI'],
-    image: 'project-neural-npc.png',
-    scene: 'AI SYSTEM',
+      'End-to-end phishing website detection system combining TF-IDF features and BERT contextual embeddings, evaluated across machine learning, ensemble learning, and transformer fine-tuning approaches.',
+    stack: ['Python', 'BERT', 'TF-IDF', 'Jupyter Notebook'],
+    image: 'project-nebula-ai.png',
+    scene: 'AI SECURITY',
+    link: "https://github.com/JhonDoeTheUnkown/Phishing-Website-Detection-Using-Contextual-TF-IDF-BERT-Representation-on-URLs"
   },
-
   {
     number: '02',
-    title: 'PIXEL RUNNER',
-    subtitle: '2D Endless Runner',
+    title: 'PIMA DIABETES PREDICTOR',
+    subtitle: 'Pima Indians Diabetes Prediction',
     description:
-      'A small 2D game prototype where the player avoids obstacles, collects points, and survives as long as possible while the game gradually becomes faster.',
-    stack: ['Unity', 'C#', '2D Game'],
-    image: 'project-pixel-runner.png',
-    scene: 'GAME SYSTEM',
+      'End-to-end machine learning project for diabetes prediction using the Pima Indians Diabetes Dataset, including EDA, preprocessing, logistic regression modeling, ROC-AUC evaluation, and cross-validation.',
+    stack: ['Python', 'Scikit-learn', 'EDA', 'Jupyter Notebook'],
+    image: 'project-codetour.png',
+    scene: 'MACHINE LEARNING',
+    link: 'https://github.com/JhonDoeTheUnkown/Pima-Indiana-Diabetes-Prediction',
   },
-
   {
     number: '03',
-    title: 'AI COMPANION',
-    subtitle: 'Interactive AI Character',
+    title: 'PLATFORMER GAME LEARNING',
+    subtitle: 'Unity 2D Platformer',
     description:
-      'A simple AI companion prototype that allows players to interact with a virtual character through contextual conversations and basic personality responses.',
-    stack: ['Python', 'LLM', 'FastAPI'],
-    image: 'project-ai-companion.png',
-    scene: 'AI × GAMEPLAY',
+      'A responsive 2D platformer game built in Unity and C# as part of a game development learning journey, featuring precise movement, state-driven animations, and structured gameplay systems.',
+    stack: ['Unity', 'C#', 'Game Development'],
+    image: 'project-and-chat.png',
+    scene: 'UNITY GAMEPLAY',
+    link: 'https://github.com/JhonDoeTheUnkown/PlatformerGameLearning',
   },
-
   {
     number: '04',
-    title: 'DUNGEON ESCAPE',
-    subtitle: 'Simple Dungeon Game',
+    title: 'LEARNING UNITY',
+    subtitle: 'Unity Learning Journey',
     description:
-      'A lightweight dungeon game where the player explores rooms, avoids enemies, collects items, and finds the exit.',
-    stack: ['Unity', 'C#', 'Game Development'],
-    image: 'project-dungeon-escape.png',
-    scene: 'GAME SYSTEM',
+      'A repository documenting a learning journey, development notes, and mini-projects while mastering Unity and C# game development fundamentals.',
+    stack: ['Unity', 'C#', 'ShaderLab'],
+    image: 'project-and-chat.png',
+    scene: 'GAME DEV JOURNEY',
+    link: 'https://github.com/JhonDoeTheUnkown/LearningUnity',
   },
-
   {
     number: '05',
-    title: 'VISION BOT',
-    subtitle: 'AI Object Detection',
+    title: 'FLAPPY BIRD',
+    subtitle: 'Classic Flappy Bird Clone',
     description:
-      'A small computer vision experiment that detects objects from a camera feed and displays their names and confidence scores in real time.',
-    stack: ['Python', 'OpenCV', 'YOLO'],
-    image: 'project-vision-bot.png',
-    scene: 'COMPUTER VISION',
+      'A Flappy Bird-inspired 2D game developed in Unity with C#, built to practice classic game loops, physics, and UI implementation.',
+    stack: ['Unity', 'C#', '2D Game'],
+    image: 'project-codetour.png',
+    scene: 'ARCADE GAME',
+    link: 'https://github.com/JhonDoeTheUnkown/FlappyBird',
   },
 ]
